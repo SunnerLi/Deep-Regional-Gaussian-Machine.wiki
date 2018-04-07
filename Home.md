@@ -5,7 +5,7 @@ Deep Regional Gaussian Machine
 
 Abstraction
 ---
-In this repository, we demonstrate another idea which called deep regional gaussian machine. Additionally, the regional gaussian module can be deployed to any common deep learning model. The deep regional gaussian machine is also tested toward MNIST and CIFAR10 dataset. The results show that the faster convergence phenomenon can be obtained.
+In this repository, we demonstrate another idea which called deep regional gaussian machine. Additionally, the regional gaussian module can be deployed to any common deep learning model. The deep regional gaussian machine is also tested toward MNIST and CIFAR10 dataset. The results show that the faster convergence phenomenon can be obtained. The detail is described in the report. 
 
 Usage
 ---
@@ -29,3 +29,5 @@ class YourModel(nn.Module):
 
 Result
 ---
+The self-gaussian or region size = 3 can obtain the convergence benefit.    
+![](https://github.com/SunnerLi/Deep-Regional-Gaussian-Machine/blob/master/img/experiment3.png)
