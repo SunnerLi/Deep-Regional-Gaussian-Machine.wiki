@@ -7,7 +7,7 @@ Deep Regional Gaussian Machine
 
 Abstraction
 ---
-In this repository, we demonstrate another idea which called deep regional gaussian machine. Additionally, the regional gaussian module can be deployed to any common deep learning model. The deep regional gaussian machine is also tested toward MNIST and CIFAR10 dataset. The results show that the faster convergence phenomenon can be obtained. The detail is described in the report. 
+In this repository, we demonstrate another idea which called deep regional gaussian machine. Additionally, the regional gaussian module can be deployed to any common deep learning model. The deep regional gaussian machine is also tested toward MNIST and CIFAR10 dataset. The results show that the faster convergence phenomenon can be obtained. The detail is described in the [report](https://github.com/SunnerLi/Deep-Regional-Gaussian-Machine/blob/master/doc/deep%20regional%20gaussian%20machine.pdf). 
 
 Usage
 ---
