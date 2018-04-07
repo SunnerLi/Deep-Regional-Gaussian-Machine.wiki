@@ -3,7 +3,7 @@ Deep Regional Gaussian Machine
 [![Packagist](https://img.shields.io/badge/Pytorch-0.3.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
-![](https://imgur.com/IWdjGg0)
+![](https://i.imgur.com/IWdjGg0.jpg)
 
 Abstraction
 ---
