@@ -3,6 +3,8 @@ Deep Regional Gaussian Machine
 [![Packagist](https://img.shields.io/badge/Pytorch-0.3.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
+![](https://imgur.com/IWdjGg0)
+
 Abstraction
 ---
 In this repository, we demonstrate another idea which called deep regional gaussian machine. Additionally, the regional gaussian module can be deployed to any common deep learning model. The deep regional gaussian machine is also tested toward MNIST and CIFAR10 dataset. The results show that the faster convergence phenomenon can be obtained. The detail is described in the report. 
